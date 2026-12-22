@@ -1,0 +1,12 @@
+*
+!*/
+!/.gitignore
+!/README.md
+!/LICENSE
+!/demo.ps1
+!/启动演示.cmd
+!/06 数据库设计与实施/research_fund.sql
+!/06 数据库设计与实施/verify_research_fund.sql
+!/07 桌面系统设计与实现/build.ps1
+!/07 桌面系统设计与实现/start.cmd
+!/07 桌面系统设计与实现/src/main/java/rf/*.java
